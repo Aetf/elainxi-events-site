@@ -26,7 +26,7 @@ jobs:
           path: main-repo
 
       - name: Setup Tools (Main)
-        uses: jdx/mise-action@v4
+        uses: jdx/mise-action@v4.2.3
         with:
           install_args: "node npm:hexo-cli"
 
